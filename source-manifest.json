@@ -1,0 +1,15 @@
+{
+  "canonicalUrl": "https://threeui.com/landing-pages/bestsellers-book-showcase.html",
+  "bundleUrl": "https://threeui.com/source-code/bestsellers-book-showcase.json",
+  "supplementalSourceBase": "https://raw.githubusercontent.com/MengTo/threeui/main/src/shaders/",
+  "originalRequestedHtmlSha256": "7c1ed1ca4a4c58f1c33956c84edd8f7ba450ea0312df718701e634a207568138",
+  "currentHtmlAuthorizedByUser": true,
+  "files": {
+    "public/landing-pages/bestsellers-book-showcase.html": "3e3a6375912e1d8479c29c4eb7a0c115fdf6866b931546e4e2adf1c04a5ca87e",
+    "vendor/threeui/src/shaders/landing-pages/LandingPageFrame.tsx": "61de2cc50888aac4ac5557420b07fa47ed3543bb57c1e0055fafdefa53dbaa78",
+    "vendor/threeui/src/shaders/threeui.css": "efe4447139f1358dd8e9be68edf6fa46cbefbd1de423a4d6c439ca61d2c8eccf",
+    "vendor/threeui/src/shaders/landing-pages/pageTypography.ts": "809cc65797d531cd3b3ca5a56815d55d24b3ee8d293e4e4bad6fdfe6c83244cc",
+    "vendor/threeui/src/shaders/landing-pages/pageRecipes.ts": "f1ac87aef530d7b010bcc496c23936f3e892095194b00e2a0b1f27922801498a",
+    "vendor/threeui/src/shaders/fonts/fragment-mono.woff2": "4f4dc27f4a770c0d02fde800daa836c8adc0d1e423b28da74baaf0d1cc3ab96c"
+  }
+}
